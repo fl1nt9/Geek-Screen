@@ -28,9 +28,9 @@
      inkscape:deskcolor="#505050"
      inkscape:document-units="px"
      showguides="true"
-     inkscape:zoom="0.70710678"
-     inkscape:cx="268.70058"
-     inkscape:cy="328.80465"
+     inkscape:zoom="0.5"
+     inkscape:cx="178"
+     inkscape:cy="269"
      inkscape:window-width="1366"
      inkscape:window-height="715"
      inkscape:window-x="-8"
@@ -157,10 +157,10 @@
      inkscape:export-xdpi="96"
      inkscape:export-ydpi="96"><path
        id="rect17"
-       style="fill:#0d2626;stroke-width:0.0499999;stroke-linejoin:round;stroke-miterlimit:4.4;paint-order:stroke fill markers"
+       style="fill:none;stroke-width:0.0499999;stroke-linejoin:round;stroke-miterlimit:4.4;paint-order:stroke fill markers;stroke:none"
        d="M 97.376892,693.0672 H 232.84357 V 828.53387 H 97.376892 Z" /><g
        id="g17"
-       transform="matrix(0.84419691,0,0,0.84419691,266.15125,33.04171)"
+       transform="matrix(0.84419691,0,0,0.84419691,266.15125,28.925759)"
        style="stroke-width:1.18456"><path
          id="path2-1"
          style="fill:#00b2a4;fill-opacity:1;stroke:none;stroke-width:0.118455;stroke-linejoin:round;stroke-miterlimit:4.4;paint-order:stroke fill markers"
