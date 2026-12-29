@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="100mm"
+   height="99.999634mm"
+   viewBox="0 0 100 99.999634"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="stremio.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.32315316"
+     inkscape:cx="89.740729"
+     inkscape:cy="97.476999"
+     inkscape:window-width="1366"
+     inkscape:window-height="715"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-124.37104,-118.1433)">
+    <path
+       d="m 174.37186,118.1433 a 4.9879899,4.9879899 0 0 0 -3.53778,1.4686 l -44.99353,44.99472 a 4.9913897,4.9913897 0 0 0 0,7.07399 l 44.99353,44.99308 a 4.9919898,4.9919898 0 0 0 7.07396,0 l 44.99349,-44.99308 a 4.9913897,4.9913897 0 0 0 0,-7.07399 L 177.90804,119.6119 a 4.9839901,4.9839901 0 0 0 -3.53602,-1.4686 z m -6.96978,31.60892 a 0.8339983,0.8339983 0 0 1 0.54063,0.16119 l 23.87227,17.55874 a 0.83359827,0.83359827 0 0 1 0,1.34322 l -23.87227,17.55858 a 0.83359827,0.83359827 0 0 1 -1.32861,-0.67241 v -35.11732 a 0.8339983,0.8339983 0 0 1 0.78798,-0.832"
+       style="fill:#f2f2f2;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       id="path1-8" />
+  </g>
+</svg>

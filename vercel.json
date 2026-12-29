@@ -1,0 +1,23 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/icons/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" }
+      ]
+    }
+  ],
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/manifest.json", "destination": "/api/index" },
+    { "source": "/:config/manifest.json", "destination": "/api/index" },
+    { "source": "/catalog/(.*)", "destination": "/api/index" },
+    { "source": "/:config/catalog/(.*)", "destination": "/api/index" },
+    { "source": "/meta/(.*)", "destination": "/api/index" },
+    { "source": "/:config/meta/(.*)", "destination": "/api/index" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

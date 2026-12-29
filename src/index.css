@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/font/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/font/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #0D2626;
+    color: #f2f2f2;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Hide page scrollbar while keeping scroll functional */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom teal vertical scrollbar on the left inside catalog blocks only, without arrow buttons */
+.catalog-scroll {
+  direction: rtl;
+}
+
+.catalog-scroll > * {
+  direction: ltr;
+}
+
+/* Inner LTR horizontal touch-scroll area (no visible horizontal bar) */
+.catalog-hscroll {
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.catalog-hscroll::-webkit-scrollbar {
+  display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .catalog-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #00B2A4 #0D2626;
+  }
+}
+
+.catalog-scroll::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+
+.catalog-scroll::-webkit-scrollbar-track {
+  background: #0D2626;
+  margin-top: 3px;
+  margin-bottom: 3px;
+}
+
+.catalog-scroll::-webkit-scrollbar-thumb {
+  background: #00B2A4;
+  border-radius: 9999px;
+}
+
+.catalog-scroll::-webkit-scrollbar-thumb:hover {
+  background: #00c9b9;
+}
+
+.catalog-scroll::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+@property --tmdb-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes tmdb-border-spin {
+  to {
+    --tmdb-angle: 360deg;
+  }
+}
+
+.tmdb-pill-spin {
+  background: conic-gradient(
+    from var(--tmdb-angle),
+    rgba(242, 242, 242, 0.22) 0deg,
+    rgba(242, 242, 242, 0.3) 200deg,
+    #f2f2f2 295deg,
+    #ffffff 340deg,
+    #f2f2f2 360deg
+  );
+  animation: tmdb-border-spin 1.8s linear infinite;
+}
