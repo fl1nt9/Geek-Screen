@@ -1,17 +1,15 @@
 <div align="center">
-  <p>
-    <img src="public/icons/logo.svg" alt="Geek Screen" width="180" />
-  </p>
-
-  <p><strong>Minimalist Stremio &amp; Nuvio Catalog &amp; Metadata Addon for 8 Franchises</strong></p>
-
+  <img src="public/icons/logo-readme.svg" alt="Geek Screen" width="260" /><br />
+  <br />
+  <strong>Catalogs &amp; Metadata for the Greatest Geek Franchises in History</strong><br />
+  <br />
   <p>
     <img src="https://img.shields.io/badge/version-1.0.0-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Version" />
     <img src="https://img.shields.io/badge/stremio-addon_protocol-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Stremio" />
     <img src="https://img.shields.io/badge/nuvio-compatible-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Nuvio" />
     <img src="https://img.shields.io/badge/franchises-8-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Franchises" />
     <img src="https://img.shields.io/badge/catalogs-67-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Catalogs" />
-    <img src="https://img.shields.io/badge/titles-593-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Titles" />
+    <img src="https://img.shields.io/badge/titles-593-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Titles" />
     <img src="https://img.shields.io/badge/languages-10-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Languages" />
   </p>
 
@@ -35,11 +33,11 @@
 | **DC Comics** | 24 | 268 | DCEU, DCU, Classic, Burton/Schumacher, Arrowverse, Elseworlds &amp; Streaming, DCAU, DCAMU, Tomorrowverse, Super Friends, Filmation |
 | **Marvel Comics** | 23 | 207 | MCU (Release &amp; Chronological), X-Men (Fox), Sony Spider-Man, Spider-Verse, Super Sentai, Yostverse, Madhouse Anime, 80s/90s/Disney XD/Disney Jr |
 | **Star Wars** | 6 | 38 | Release, Machete Order, Ernst Rister Order, Live-Action Series, Animations |
-| **Doctor Who** | 4 | 17 | Movies, Live-Action Series, Animated Movies &amp; Series |
 | **Star Trek** | 3 | 27 | Movies, Live-Action Series, Animated Series |
-| **Middle-earth** | 3 | 14 | The Lord of the Rings &amp; The Hobbit Movies, Series, Animations |
-| **Wizarding World** | 2 | 16 | Harry Potter &amp; Fantastic Beasts Movies, Series |
 | **Indiana Jones** | 2 | 6 | Movies, Series |
+| **Whoniverse** | 4 | 17 | Doctor Who Movies, Live-Action Series, Animated Movies &amp; Series |
+| **The Lord of the Rings** | 3 | 14 | Middle-earth Movies, Series, Animations |
+| **Wizarding World** | 2 | 16 | Harry Potter &amp; Fantastic Beasts Movies, Series |
 
 **Languages (10):** `de-DE` &middot; `en-US` &middot; `es-ES` &middot; `fr-FR` &middot; `hi-IN` &middot; `ja-JP` &middot; `pt-BR` &middot; `pt-PT` &middot; `ru-RU` &middot; `zh-CN`
 
@@ -80,14 +78,14 @@ Optional environment variables: `PORT`, `TMDB_API_KEY`, `IMDB_API_KEY`, `PUBLIC_
 - **Star Trek**
   - [Wikipedia — List of Star Trek films](https://en.wikipedia.org/wiki/List_of_Star_Trek_films)
   - [Wikipedia — List of Star Trek television series](https://en.wikipedia.org/wiki/List_of_Star_Trek_television_series)
-- **Doctor Who**
+- **Indiana Jones**
+  - [Wikipedia — Indiana Jones (franchise)](https://en.wikipedia.org/wiki/Indiana_Jones_(franchise))
+- **Whoniverse (Doctor Who)**
   - [Wikipedia — List of Doctor Who episodes (2005–present)](https://en.wikipedia.org/wiki/List_of_Doctor_Who_episodes_(2005%E2%80%93present))
-- **Middle-earth**
+- **The Lord of the Rings (Middle-earth)**
   - [Wikipedia — Middle-earth in film](https://en.wikipedia.org/wiki/Middle-earth_in_film)
 - **Wizarding World**
   - [Wikipedia — Wizarding World](https://en.wikipedia.org/wiki/Wizarding_World)
-- **Indiana Jones**
-  - [Wikipedia — Indiana Jones (franchise)](https://en.wikipedia.org/wiki/Indiana_Jones_(franchise))
 
 ---
 
