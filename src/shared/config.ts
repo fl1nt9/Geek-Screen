@@ -1290,7 +1290,7 @@ export const CATALOG_DEFINITIONS: CatalogDefinition[] = [
   },
 ];
 
-export const ADDON_VERSION = '1.1.0';
+export const ADDON_VERSION = '1.0.0';
 
 export const VALID_CATALOG_IDS = new Set<CatalogId>(CATALOG_DEFINITIONS.map((c) => c.id));
 const CATALOG_DEFINITION_MAP = new Map<string, CatalogDefinition>(CATALOG_DEFINITIONS.map((c) => [c.id, c]));
