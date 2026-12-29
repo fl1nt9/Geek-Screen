@@ -17,12 +17,12 @@
 
   <p>
     <a href="https://b6227e03307a-geek-screen-docker.baby-beamup.club/">Configurator</a>
-    &middot;
-    <a href="https://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json">Manifest URL</a>
-    &nbsp;&nbsp;
+    &nbsp;
     <a href="stremio://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json"><img src="public/icons/stremio.svg" alt="Stremio" height="20" valign="middle" /></a>
     &nbsp;<img src="public/icons/divider.svg" alt="|" height="18" valign="middle" />&nbsp;
     <a href="nuvio://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json"><img src="public/icons/nuvio.svg" alt="Nuvio" height="20" valign="middle" /></a>
+    &nbsp;
+    <a href="https://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json">Manifest URL</a>
   </p>
 </div>
 
