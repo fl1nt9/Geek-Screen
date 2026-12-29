@@ -1,24 +1,28 @@
 <div align="center">
-  <img src="public/icons/logo-readme.svg" alt="Geek Screen" width="260" /><br />
-  <br />
-  <strong>Catalogs &amp; Metadata for the Greatest Geek Franchises in History</strong><br />
-  <br />
   <p>
-    <img src="https://img.shields.io/badge/version-1.0.0-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Version" />
-    <img src="https://img.shields.io/badge/stremio-addon_protocol-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Stremio" />
-    <img src="https://img.shields.io/badge/nuvio-compatible-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Nuvio" />
-    <img src="https://img.shields.io/badge/franchises-8-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Franchises" />
-    <img src="https://img.shields.io/badge/catalogs-67-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Catalogs" />
+    <img src="public/icons/logo-readme.svg" alt="Geek Screen" width="260" />
+  </p>
+
+  <p><strong>Catalogs &amp; Metadata for the Greatest Geek Franchises in History</strong></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/version-1.0.0-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Version" />
+    <img src="https://img.shields.io/badge/stremio-addon_protocol-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Stremio" />
+    <img src="https://img.shields.io/badge/nuvio-compatible-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Nuvio" />
+    <img src="https://img.shields.io/badge/franchises-8-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Franchises" />
+    <img src="https://img.shields.io/badge/catalogs-67-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Catalogs" />
     <img src="https://img.shields.io/badge/titles-593-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Titles" />
-    <img src="https://img.shields.io/badge/languages-10-121212?style=flat-square&labelColor=1f1f1f&color=f2f2f2" alt="Languages" />
+    <img src="https://img.shields.io/badge/languages-10-121212?style=flat-square&labelColor=00B2A4&color=f2f2f2" alt="Languages" />
   </p>
 
   <p>
     <a href="https://b6227e03307a-geek-screen-docker.baby-beamup.club/">Configurator</a>
     &middot;
     <a href="https://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json">Manifest URL</a>
-    &middot;
-    <a href="stremio://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json">Install in Stremio</a>
+    &nbsp;&nbsp;
+    <a href="stremio://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json"><img src="public/icons/stremio.svg" alt="Stremio" height="20" valign="middle" /></a>
+    &nbsp;<img src="public/icons/divider.svg" alt="|" height="18" valign="middle" />&nbsp;
+    <a href="nuvio://b6227e03307a-geek-screen-docker.baby-beamup.club/manifest.json"><img src="public/icons/nuvio.svg" alt="Nuvio" height="20" valign="middle" /></a>
   </p>
 </div>
 
