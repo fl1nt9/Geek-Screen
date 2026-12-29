@@ -28,8 +28,11 @@ function getBaseUrl(req: Request): string {
   const rawReqHost = req.headers.host || `localhost:${process.env.PORT || 7000}`;
   const reqHost = rawReqHost.split(',')[0].trim();
 
-  // Beamup/Dokku proxies can send an internal app name (without a domain) in x-forwarded-host.
-  const host = fwdHost && (fwdHost.includes('.') || fwdHost.startsWith('localhost')) ? fwdHost : reqHost;
+  // Beamup/Dokku proxies can send an internal app name (without a domain) in Host / x-forwarded-host.
+  let host = fwdHost && (fwdHost.includes('.') || fwdHost.startsWith('localhost')) ? fwdHost : reqHost;
+  if (host && !host.includes('.') && !host.startsWith('localhost') && !host.startsWith('127.0.0.1')) {
+    host = `${host.replace(/:\d+$/, '')}.baby-beamup.club`;
+  }
   return `${proto}://${host}`;
 }
 
