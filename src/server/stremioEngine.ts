@@ -203,7 +203,7 @@ export function buildManifest(config: HeroesAddonConfig, baseUrl?: string, isDef
     version: ADDON_VERSION,
     name: isDefaultRoot ? 'Geek Screen' : `Geek Screen (${langOption?.shortLabel ?? lang})`,
     description: isDefaultRoot
-      ? 'Curated DC & Marvel movies, live-action series, and animations in release and chronological order across 10 languages, with optional TMDB & IMDb enrichment.'
+      ? 'Catalogs and metadata for 8 major geek franchises (DC, Marvel, Star Wars, Star Trek, Indiana Jones, Whoniverse, The Lord of the Rings, and Wizarding World) across 10 languages, with optional TMDB & IMDb enrichment.'
       : UI_STRINGS[lang].manifestDescription,
     logo: baseUrl ? `${baseUrl}/icons/logo.svg` : undefined,
     resources: ['catalog', 'meta'],
