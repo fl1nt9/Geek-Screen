@@ -14,12 +14,22 @@ import { resolveEffectiveTmdbKey, verifyTmdbKey } from './tmdbService.js';
 import { resolveEffectiveImdbKey, verifyImdbKey } from './imdbService.js';
 
 function getBaseUrl(req: Request): string {
+  const configured = process.env.PUBLIC_BASE_URL?.trim().replace(/\/+$/, '');
+  if (configured) return configured;
+
   const protoHeader = req.headers['x-forwarded-proto'];
   const rawProto = Array.isArray(protoHeader) ? protoHeader[0] : protoHeader || req.protocol || 'https';
   const proto = rawProto.split(',')[0].trim() || 'https';
-  const hostHeader = req.headers['x-forwarded-host'] || req.headers.host || `localhost:${process.env.PORT || 7000}`;
-  const rawHost = Array.isArray(hostHeader) ? hostHeader[0] : hostHeader;
-  const host = rawHost.split(',')[0].trim();
+
+  const fwdHostHeader = req.headers['x-forwarded-host'];
+  const rawFwdHost = Array.isArray(fwdHostHeader) ? fwdHostHeader[0] : fwdHostHeader;
+  const fwdHost = rawFwdHost?.split(',')[0].trim() || '';
+
+  const rawReqHost = req.headers.host || `localhost:${process.env.PORT || 7000}`;
+  const reqHost = rawReqHost.split(',')[0].trim();
+
+  // Beamup/Dokku proxies can send an internal app name (without a domain) in x-forwarded-host.
+  const host = fwdHost && (fwdHost.includes('.') || fwdHost.startsWith('localhost')) ? fwdHost : reqHost;
   return `${proto}://${host}`;
 }
 
