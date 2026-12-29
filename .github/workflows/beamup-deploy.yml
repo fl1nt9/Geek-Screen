@@ -18,8 +18,8 @@ jobs:
 
       - name: Deploy to Beamup
         uses: Stremio/beamup-deploy-action@v1.0.1
-        env:
-          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-          BEAMUP_HOST: ${{ vars.BEAMUP_HOST || 'a.baby-beamup.club' }}
-          USERNAME_GITHUB: ${{ vars.USERNAME_GITHUB || 'fl1nt9' }}
-          PROJECT_NAME: ${{ vars.PROJECT_NAME || 'geek-screen-docker' }}
+        with:
+          ssh_private_key: ${{ secrets.SSH_PRIVATE_KEY }}
+          beamup_host: ${{ vars.BEAMUP_HOST || 'a.baby-beamup.club' }}
+          username_github: ${{ vars.USERNAME_GITHUB || 'fl1nt9' }}
+          project_name: ${{ vars.PROJECT_NAME || 'geek-screen-docker' }}
