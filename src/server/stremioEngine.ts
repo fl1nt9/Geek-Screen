@@ -223,6 +223,15 @@ export function buildManifest(config: HeroesAddonConfig, baseUrl?: string, isDef
       configurable: true,
       configurationRequired: false,
     },
+    ...(isDefaultRoot
+      ? {
+          stremioAddonsConfig: {
+            issuer: 'https://stremio-addons.net',
+            signature:
+              'eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2In0..141OtsRz6c__Gq6EIjj0jQ.550Cu06SRgluTPviTiVgpULGiytn8xvqTdeMIudKPD02z7qzXw5sO3Q_roy8Wz_EmuB20NU0N52sFfR44tS2Aik7dbWPpzP5xja_t_coecz9wJ1pQvYtIO8LLPZDEXMc.Vk1fetW5YKZbDE87AxWsxQ',
+          },
+        }
+      : {}),
   };
 }
 
