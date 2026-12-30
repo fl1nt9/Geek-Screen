@@ -186,13 +186,15 @@ export function createApp(): Express {
     res.status(204).end();
   });
 
-  // 1. Manifest Routes
-  app.get('/manifest.json', stremioCors, addonJsonCache, (req: Request, res: Response) => {
+  // 1. Manifest Routes (always revalidate so claims and version bumps propagate immediately)
+  app.get('/manifest.json', stremioCors, (req: Request, res: Response) => {
+    res.setHeader('Cache-Control', 'no-cache, must-revalidate');
     const config = getRequestConfig(req, res);
     res.json(buildManifest(config, getBaseUrl(req), true));
   });
 
-  app.get('/:config/manifest.json', stremioCors, addonJsonCache, (req: Request, res: Response) => {
+  app.get('/:config/manifest.json', stremioCors, (req: Request, res: Response) => {
+    res.setHeader('Cache-Control', 'no-cache, must-revalidate');
     const config = getRequestConfig(req, res);
     res.json(buildManifest(config, getBaseUrl(req)));
   });
