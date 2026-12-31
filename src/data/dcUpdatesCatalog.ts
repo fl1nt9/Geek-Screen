@@ -2,9 +2,10 @@ import type { MediaEntry } from '../shared/types.js';
 import { buildTitles } from './catalogSources.js';
 
 export const DC_UPDATES_MEDIA: MediaEntry[] = [
-  // ===================== DC LIVE-ACTION MOVIES (8 added) =====================
+  // ===================== DC LIVE-ACTION MOVIES (7 added) =====================
   {
-    id: 'tt0044124',
+    id: 'tt0044091',
+    tmdbId: 41800,
     type: 'movie',
     studio: 'dc',
     isAnimation: false,
@@ -29,7 +30,8 @@ export const DC_UPDATES_MEDIA: MediaEntry[] = [
     },
   },
   {
-    id: 'tt0072357',
+    id: 'tt0072419',
+    tmdbId: 161620,
     type: 'movie',
     studio: 'dc',
     isAnimation: false,
@@ -104,7 +106,8 @@ export const DC_UPDATES_MEDIA: MediaEntry[] = [
     },
   },
   {
-    id: 'tt0098115',
+    id: 'tt0098193',
+    tmdbId: 19142,
     type: 'movie',
     studio: 'dc',
     isAnimation: false,
@@ -176,31 +179,6 @@ export const DC_UPDATES_MEDIA: MediaEntry[] = [
     descriptions: {
       'pt-BR': 'O caçador de recompensas desfigurado Jonah Hex é contratado pelo governo americano para deter um ex-general terrorista.',
       'en-US': 'The scarred bounty hunter Jonah Hex is tracked down by the U.S. military to stop a terrorist plotting an attack.',
-    },
-  },
-  {
-    id: 'tt13921904',
-    type: 'movie',
-    studio: 'dc',
-    isAnimation: false,
-    universe: 'DC_ELSEWORLDS',
-    releaseYear: 2022,
-    releaseInfo: '2022',
-    releaseOrder: 202208,
-    chronologicalOrder: 202208,
-    imdbRating: '6.0',
-    runtime: '90 min',
-    genres: ['action', 'adventure', 'crime'],
-    director: ['Adil El Arbi', 'Bilall Fallah'],
-    cast: ['Leslie Grace', 'J.K. Simmons', 'Michael Keaton', 'Brendan Fraser'],
-    titles: buildTitles({
-      'pt-BR': 'Batgirl',
-      'pt-PT': 'Batgirl',
-      'en-US': 'Batgirl',
-    }),
-    descriptions: {
-      'pt-BR': 'Barbara Gordon assume o manto de Batgirl para defender Gotham City contra o perigoso vilão Firefly.',
-      'en-US': 'Barbara Gordon suits up as Batgirl to protect Gotham City from the villainous Firefly.',
     },
   },
 
