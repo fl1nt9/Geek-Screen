@@ -2,7 +2,7 @@ import type { MediaEntry } from '../shared/types.js';
 import { buildTitles } from './catalogSources.js';
 
 export const DC_UPDATES_MEDIA: MediaEntry[] = [
-  // ===================== DC LIVE-ACTION MOVIES (13 added) =====================
+  // ===================== DC LIVE-ACTION MOVIES (12 added) =====================
   {
     id: 'tt0044091',
     tmdbId: 41800,
@@ -283,33 +283,6 @@ export const DC_UPDATES_MEDIA: MediaEntry[] = [
     descriptions: {
       'pt-BR': 'Telefilme de 2003 em que Adam West e Burt Ward investigam o roubo do Batmóvel original enquanto relembram os bastidores da série.',
       'en-US': 'Adam West and Burt Ward investigate the theft of the original Batmobile while recounting memories from the classic 1966 series.',
-    },
-  },
-  {
-    id: 'sh:dc_etta_mission_2017',
-    tmdbId: 1255345,
-    type: 'movie',
-    studio: 'dc',
-    isAnimation: false,
-    universe: 'UEDC',
-    phase: 'UEDC',
-    releaseYear: 2017,
-    releaseInfo: '2017',
-    releaseOrder: 201708,
-    chronologicalOrder: 1.5,
-    imdbRating: '',
-    runtime: '3 min',
-    genres: ['action', 'adventure'],
-    director: ['Patty Jenkins'],
-    cast: ['Lucy Davis', 'Saïd Taghmaoui', 'Ewen Bremner', 'Eugene Brave Rock'],
-    titles: buildTitles({
-      'pt-BR': "Etta's Mission",
-      'pt-PT': "Etta's Mission",
-      'en-US': "Etta's Mission",
-    }),
-    descriptions: {
-      'pt-BR': 'Epílogo de Mulher-Maravilha em que Etta Candy recruta os aliados de Steve Trevor para uma missão secreta ligando ao filme Liga da Justiça.',
-      'en-US': 'Wonder Woman epilogue short in which Etta Candy recruits Steve Trevor’s comrades for a secret mission leading into Justice League.',
     },
   },
   {
