@@ -203,7 +203,7 @@ export function buildManifest(config: HeroesAddonConfig, baseUrl?: string, isDef
     version: ADDON_VERSION,
     name: isDefaultRoot ? 'Geek Screen' : `Geek Screen (${langOption?.shortLabel ?? lang})`,
     description: isDefaultRoot
-      ? 'Catalogs & metadata for the greatest geek franchises in history across 10 languages (TMDB & IMDb).'
+      ? 'Catalogs & metadata for the greatest geek franchises in history!'
       : UI_STRINGS[lang].manifestDescription,
     logo: baseUrl ? `${baseUrl}/icons/logo.svg` : undefined,
     resources: ['catalog', 'meta'],
