@@ -22,7 +22,6 @@ export type CatalogId =
   | 'dc_dceu_release'
   | 'dc_dceu_chrono'
   | 'dc_dcu_release'
-  | 'dc_dcu_chrono'
   // DC Series
   | 'dc_series_all'
   | 'dc_series_classic'

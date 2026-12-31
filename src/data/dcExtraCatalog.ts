@@ -151,7 +151,7 @@ export const DC_EXTRA_MEDIA: MediaEntry[] = [
     releaseYear: 2023,
     releaseInfo: '2023',
     releaseOrder: 202312,
-    chronologicalOrder: 16,
+    chronologicalOrder: 15,
     imdbRating: '5.6',
     runtime: '124 min',
     genres: ['action', 'adventure', 'fantasy'],

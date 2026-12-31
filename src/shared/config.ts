@@ -42,16 +42,6 @@ export const CATALOG_DEFINITIONS: CatalogDefinition[] = [
     universeFilter: ['UDC'],
     includeAnimations: false,
   },
-  {
-    id: 'dc_dcu_chrono',
-    studio: 'dc',
-    tab: 'movies',
-    stremioType: 'movie',
-    sortMode: 'chronological',
-    defaultEnabled: true,
-    universeFilter: ['UDC'],
-    includeAnimations: false,
-  },
 
   // DC Series
   {
